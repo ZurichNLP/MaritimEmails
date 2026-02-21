@@ -1,0 +1,30 @@
+{
+  "dataset_name": "MaritimEmails",
+  "version": "1.0",
+  "statistics": {
+    "total_threads": 19817,
+    "total_emails": 103705,
+    "mean_thread_length": 5.2,
+    "min_thread_length": 1,
+    "max_thread_length": 35,
+    "mean_email_length_words": 42.49
+  },
+  "splits": {
+    "train": 14862,
+    "dev": 2378,
+    "test": 2577
+  },
+  "generation_methods": [
+    "AttrPrompting",
+    "Zero-Shot",
+    "BARE",
+    "Few-Shot"
+  ],
+  "models": [
+    "Gemini",
+    "DeepSeek",
+    "Claude",
+    "Mistral",
+    "GPT-4"
+  ]
+}
